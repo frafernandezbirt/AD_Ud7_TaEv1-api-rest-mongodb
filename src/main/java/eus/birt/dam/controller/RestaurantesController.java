@@ -73,7 +73,7 @@ public class RestaurantesController {
 
 
     /**
-     * ENDPOINT 2: Obtener restaurantes por municipio
+     * ENDPOINT 3: Obtener restaurantes por municipio
      * GET: http://localhost:8099/api/restaurantes/municipio/Bilbao
      */
     @GetMapping("/municipio/{municipio}")
@@ -90,7 +90,7 @@ public class RestaurantesController {
     }
 
     /**
-     * ENDPOINT 3: Obtener restaurantes por tipo (restaurante, bar, cafetería...)
+     * ENDPOINT 4: Obtener restaurantes por tipo (restaurante, bar, cafetería...)
      * GET: http://localhost:8099/api/restaurantes/tipo/Restaurante
      */
     @GetMapping("/tipo/{tipo}")
@@ -108,7 +108,7 @@ public class RestaurantesController {
 
 
     /**
-     * ENDPOINT 4: Obtener lista de territorios únicos (provincias)
+     * ENDPOINT 5: Obtener lista de territorios únicos (provincias)
      * GET: http://localhost:8099/api/restaurantes/territorios
      */
     @GetMapping("/territorios")
@@ -133,7 +133,7 @@ public class RestaurantesController {
     }
 
     /**
-     * ENDPOINT 5: Buscar restaurantes por nombre
+     * ENDPOINT 6: Buscar restaurantes por nombre
      * GET: http://localhost:8099/api/restaurantes/buscar?nombre=arzak
      */
     @GetMapping("/buscar")
